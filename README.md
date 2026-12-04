@@ -73,19 +73,19 @@ Se corrieron en Visual Studio Code con el comando flutter test. Cada captura mue
 
 1. grid_test.dart (11 pruebas): mover en las 4 direcciones, agregar una ficha nueva, detectar si quedan movimientos y si se ganó.
 
-![](capturas/prueba_01_grid_test.png)
+![](capturas/01_grid_test.png)
 
 2. motor_2048_test.dart (6 pruebas): compactar, fusionar y mover una fila.
 
-![](capturas/prueba_02_motor_2048_test.png)
+![](capturas/02_motor_2048_test.png)
 
 3. motor_juego_test.dart (3 pruebas): mover sin desplazamiento no agrega ficha, alcanzar el objetivo gana la partida y el puntaje se acumula.
 
-![](capturas/prueba_03_motor_juego_test.png)
+![](capturas/03_motor_juego_test.png)
 
 4. Todas las pruebas juntas (flutter test): 20 pruebas, todas pasan.
 
-![](capturas/prueba_04_todas_las_pruebas.png)
+![](capturas/04_todas_las_pruebas.png)
 
 
 Capturas de la app
@@ -107,10 +107,6 @@ Llegando a Mole (128)
 Se acabaron los movimientos
 
 ![](capturas/app_04_perdiste.png)
-
-Independencia (2048)
-
-![](capturas/app_05_independencia.png)
 
 
 Qué probar en la app
