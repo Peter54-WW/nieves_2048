@@ -37,6 +37,9 @@ Evidencia del ciclo TDD
 
 Las pruebas de test/ se escribieron antes que el código. Al correr flutter test con lib/ todavía vacía, nada compila.
 
+![](capturas/error_01_rojo_no_compila.png)
+
+
 2. Verde: las 20 pruebas pasan.
 
 Las 20 pruebas del proyecto pasan tras completar el ciclo de desarrollo (ver la sección Pruebas de escritorio).
